@@ -13,16 +13,25 @@ I am interested in using probability, statistics, mathematical modeling and comp
 - **Machine learning:** supervised learning, deep learning and model evaluation
 - **Applied mathematics:** probability, numerical methods and optimization
 
-## Selected projects
+## Selected work
 
-| Project | Focus | Results / status |
-| --- | --- | --- |
-| [Cardiovascular & Metabolic Risk Prediction](https://github.com/Siyul-sta/CDS) | Statistical classification, threshold selection and calibration | Top Excellence Award (team); internal holdout ROC-AUC 0.9208 |
-| [Deep Learning Speech Enhancement](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026) | PyTorch, time-frequency modeling and experiment automation | MaskCNN baseline and research tooling |
-| [MP-SENet Speech Enhancement](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026-Submission) | Magnitude and phase estimation, reproducible inference | Recorded validation PESQ-WB 3.2325 (not independently remeasured) |
-| [Speech Noise Reduction](https://github.com/Siyul-sta/Speech-Noise-Reduction) | Digital signal processing and numerical evaluation | Validation PESQ-WB 2.8488 across 164 files |
+### Statistical modeling & data analysis
 
-The speech enhancement repositories cover distinct approaches and experiment stages. Results are validation measurements, not hidden-test scores. See the individual repositories for evaluation conditions and limitations.
+**[Cardiovascular & Metabolic Risk Prediction](https://github.com/Siyul-sta/CDS)**
+
+Competition team project awarded Top Excellence (최우수상). Applied logistic regression, cross-validation, threshold selection, calibration and error analysis to structured clinical data. Reported internal holdout ROC-AUC: **0.9208**. See the repository for limitations.
+
+### Machine learning & experimental engineering
+
+**[Speech Enhancement Research](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026)**
+
+A single research theme spanning classical signal processing, deep learning, experimental automation and inference. The separate repositories document different approaches and stages:
+
+- [DSP approach](https://github.com/Siyul-sta/Speech-Noise-Reduction)
+- [Deep learning research and experiment tooling](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026)
+- [MP-SENet inference submission](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026-Submission)
+
+See individual repositories for validation metrics, evaluation conditions and limitations.
 
 ## Technical toolkit
 
