@@ -4,6 +4,8 @@
 
 Software Engineering undergraduate at Yonsei University (MIRAE Campus) and undergraduate researcher.
 
+[LinkedIn — Siyul Jeong](https://www.linkedin.com/in/%EC%8B%9C%EC%9C%A8-%EC%A0%95-70498735a/)
+
 I focus on statistical modeling, machine learning, and data-driven problem solving, with interests in predictive modeling, experimental evaluation, and quantitative research.
 
 ## Selected projects
