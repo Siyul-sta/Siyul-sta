@@ -1,56 +1,43 @@
 # Siyul Jeong
 
-**Quantitative Finance · Machine Learning · Data Science**
+**Machine Learning · Data Science · Quantitative Research**
 
 Software Engineering undergraduate at Yonsei University (MIRAE Campus) and undergraduate researcher.
 
-I am interested in using probability, statistics, mathematical modeling and computation to extract insights from data and make better decisions. My career interests span quantitative trading, quantitative research and machine learning engineering.
+I focus on statistical modeling, machine learning, and data-driven problem solving, with interests in predictive modeling, experimental evaluation, and quantitative research.
 
-## Research interests
+## Selected projects
 
-- **Quantitative finance:** financial time series, market microstructure, systematic trading and risk modeling
-- **Statistics:** statistical inference, predictive modeling and uncertainty quantification
-- **Machine learning:** supervised learning, deep learning and model evaluation
-- **Applied mathematics:** probability, numerical methods and optimization
+| Project | Focus | Documented result |
+| --- | --- | --- |
+| [Cardiovascular & Metabolic Risk Prediction](https://github.com/Siyul-sta/CDS) | Clinical tabular data, classification, calibration, thresholds, and error analysis | **Top Excellence Award (team project); internal holdout ROC-AUC 0.9208** |
+| [Speech Enhancement Research](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026) | DSP, MaskCNN, MP-SENet, TF-Locoformer, model evaluation and reproducible inference | **Reported validation PESQ-WB 3.4010** for the documented TF-Locoformer submission |
 
-## Selected work
+Results are from the respective projects' documented internal evaluation or validation records, not independent external or hidden-test evaluation. See the repositories for metric provenance, limitations, and reproducibility instructions.
 
-### Statistical modeling & data analysis
+The speech-enhancement portfolio consolidates the four public implementation repositories into one overview; the original submission code and experiment history remain available.
 
-**[Cardiovascular & Metabolic Risk Prediction](https://github.com/Siyul-sta/CDS)**
+## Research & additional experience
 
-Competition team project awarded Top Excellence (최우수상). Applied logistic regression, cross-validation, threshold selection, calibration and error analysis to structured clinical data. Reported internal holdout ROC-AUC: **0.9208**. See the repository for limitations.
-
-### Machine learning & experimental engineering
-
-**[Speech Enhancement Research](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026)**
-
-A single research theme spanning classical signal processing, deep learning, experimental automation and inference. The separate repositories document different approaches and stages:
-
-- [DSP approach](https://github.com/Siyul-sta/Speech-Noise-Reduction)
-- [Deep learning research and experiment tooling](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026)
-- [MP-SENet inference submission](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026-Submission)
-
-See individual repositories for validation metrics, evaluation conditions and limitations.
+- Undergraduate researcher, Data Mining Lab — academic data collection, cleaning, linkage and quality verification. Internal research material is not published here.
+- Manufacturing defect data analysis (job-training program) — clustering, regression, random forests, SHAP and visualization.
+- Vehicle detection project — YOLO data labeling and fine-tuning.
+- AI-assisted inventory and ordering system — team lead, Gangwon AI+X Hackathon.
 
 ## Technical toolkit
 
-**Programming:** Python, Git
-
-**Data & machine learning:** NumPy, pandas, SciPy, scikit-learn, PyTorch
-
-**Methods:** exploratory data analysis, classification, cross-validation, signal processing, optimization, model evaluation and reproducible experiments
+- **Programming & data:** Python, SQL, Git, NumPy, pandas, SciPy, BigQuery, Power BI
+- **Machine learning:** scikit-learn, PyTorch, classification, regression, clustering, SHAP, model evaluation
+- **Research methods:** exploratory data analysis, cross-validation, calibration, time-frequency signal processing, optimization, reproducible experiments
+- **Tools:** GitHub, Google Colab, Kaggle
 
 ## Honors & awards
 
-- **Top Excellence Award (최우수상)** — CDS Big Data Analytics Competition, team project
-- **Excellence Award (우수상)** — Gangwon AI+X Hackathon, team lead
+- **Top Excellence Award (최우수상)** — CDS Big Data Analytics Competition, team project (2026)
+- **Excellence Award (우수상)** — Gangwon AI+X Hackathon Demo Day, team lead (2025)
 
-## Current learning priorities
+## Learning & research interests
 
-- Financial time series analysis and statistical arbitrage
-- Market making and order book simulation
-- Portfolio optimization and risk modeling
-- Financial machine learning with time-aware validation
+Statistical inference, predictive modeling, uncertainty quantification, financial time series, market microstructure, numerical methods, and optimization.
 
-These are learning and future project directions, not completed trading systems or claims of investment performance.
+Current learning priorities include statistical arbitrage, order book simulation, portfolio optimization, risk modeling and time-aware validation. These are learning directions, not claims of deployed trading systems or investment performance.
