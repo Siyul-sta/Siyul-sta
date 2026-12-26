@@ -19,12 +19,17 @@ Results are from the respective projects' documented internal evaluation or vali
 
 The speech-enhancement portfolio consolidates the four public implementation repositories into one overview; the original submission code and experiment history remain available.
 
-## Research & additional experience
+## Research & additional projects
 
-- Undergraduate researcher, Data Mining Lab — academic data collection, cleaning, linkage and quality verification. Internal research material is not published here.
-- Manufacturing defect data analysis (job-training program) — clustering, regression, random forests, SHAP and visualization.
-- Vehicle detection project — YOLO data labeling and fine-tuning.
-- AI-assisted inventory and ordering system — team lead, Gangwon AI+X Hackathon.
+| Project | Scope | Portfolio |
+| --- | --- | --- |
+| Scholar Collector / research data linkage | Undergraduate research: academic metadata collection, deduplication, linkage and quality verification | Internal research; code and data remain private |
+| [Manufacturing quality & defect analysis](projects/manufacturing-quality-analysis.md) | Comento job training; EDA, clustering, regression, SHAP and Power BI | Case study |
+| [Real-time vehicle detection](projects/vehicle-detection.md) | AI coursework; YOLOv4 labeling, fine-tuning and webcam inference | Case study |
+| [AI-assisted ordering and inventory optimization](projects/inventory-hackathon.md) | Gangwon AI+X Hackathon; team lead, Excellence Award | Case study |
+| [YUL Labs / Student OS](https://github.com/Siyul-sta/yul-labs) | Student productivity workflow design and responsive landing page | Public landing-page source; product listed as coming soon |
+
+The case studies describe completed academic, training and hackathon work without redistributing restricted datasets, course assets, team code or unpublished research. They are not additional executable repositories.
 
 ## Technical toolkit
 
