@@ -11,6 +11,6 @@ A Windows-oriented prototype for reviewing meeting transcripts and producing AI-
 
 The package documents an intended Tactiq OAuth and OpenAI API integration. Actual account authentication, production transcript latency and real-world service compatibility are not established by the included demo tests.
 
-Confidential meeting materials, transcripts, account identifiers, credentials, and implementation are excluded from this public case study.
+Confidential meeting materials, transcripts, account identifiers, credentials, and the original operational implementation are excluded from this public case study. [Meeting Copilot demo](https://github.com/Siyul-sta/meeting-copilot-demo) is a runnable anonymized adaptation with simulated transcripts and advice; live external integrations are disabled.
 
 **Skills:** Python, HTTP APIs, OAuth integration design, LLM workflow orchestration, automated testing.
