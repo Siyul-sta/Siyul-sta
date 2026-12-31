@@ -25,3 +25,6 @@ A spatial grid replaces the full pairwise distance matrix for two-dimensional in
 The original recorded benchmark used fresh processes, one BLAS thread, and three trials per condition. Label and point-type hashes were used to compare correctness. Peak RSS includes the process baseline; these hardware-specific results do not guarantee the same speedup for other distributions. Dense inputs can still produce costly neighborhoods.
 
 **Skills:** NumPy, statistical learning, unsupervised learning, experimental design, time and memory complexity, reproducibility.
+
+## Runnable demo
+[Clustering algorithms demo](https://github.com/Siyul-sta/clustering-algorithms-demo) contains anonymized algorithm modules, a new synthetic benchmark and automated tests, without the original course data or submission reports.
