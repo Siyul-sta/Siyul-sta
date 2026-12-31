@@ -23,17 +23,16 @@ The speech-enhancement portfolio consolidates the four public implementation rep
 
 | Project | Scope | Portfolio |
 | --- | --- | --- |
-| Scholar Collector / research data linkage | Undergraduate research: academic metadata collection, deduplication, linkage and quality verification | Internal research; code and data remain private |
 | [Manufacturing quality & defect analysis](projects/manufacturing-quality-analysis.md) | Comento job training; EDA, clustering, regression, SHAP and Power BI | Case study |
 | [Real-time vehicle detection](projects/vehicle-detection.md) | AI coursework; YOLOv4 labeling, fine-tuning and webcam inference | Case study |
 | [AI-assisted ordering and inventory optimization](projects/inventory-hackathon.md) | Gangwon AI+X Hackathon; team lead, Excellence Award | Case study |
-| [Real-time chat moderation console](projects/chat-guard.md) | Local AI-assisted moderation, bounded queues, reliability and synthetic load tests | Case study |
-| [Clustering algorithms and performance engineering](projects/clustering-algorithms.md) | Custom K-means/DBSCAN, statistical diagnostics and grid-indexed acceleration | Case study |
-| [Local meeting assistant](projects/meeting-assistant.md) | Transcript processing, local UI, AI workflow and demo tests | Case study |
-| [Event participation & support portal](projects/event-support-portal.md) | Full-stack workflow, SQL schema, portable backend and integration tests | Case study |
+| [Real-time chat moderation console](projects/chat-guard.md) | Local AI-assisted moderation, bounded queues, reliability and synthetic load tests | [Runnable demo source](https://github.com/Siyul-sta/chat-guard-demo) |
+| [Clustering algorithms and performance engineering](projects/clustering-algorithms.md) | Custom K-means/DBSCAN, statistical diagnostics and grid-indexed acceleration | [Runnable demo source](https://github.com/Siyul-sta/clustering-algorithms-demo) |
+| [Local meeting assistant](projects/meeting-assistant.md) | Transcript processing, local UI, AI workflow and demo tests | [Runnable demo source](https://github.com/Siyul-sta/meeting-copilot-demo) |
+| [Event participation & support portal](projects/event-support-portal.md) | Full-stack workflow, SQL schema, portable backend and integration tests | [Runnable demo source](https://github.com/Siyul-sta/event-support-portal-demo) |
 | [YUL Labs / Student OS](https://github.com/Siyul-sta/yul-labs) | Student productivity workflow design and responsive landing page | Public landing-page source; product listed as coming soon |
 
-The case studies describe academic, training, hackathon, and software prototype work without redistributing restricted datasets, course assets, team code or unpublished research. They are not additional executable repositories.
+The four runnable demo repositories include anonymized implementation, setup instructions, automated tests and CI configuration. The remaining case studies document work without redistributing restricted datasets, course assets, team code or unpublished research. Original operational integrations and records are not included in the demos.
 
 ## Technical toolkit
 
