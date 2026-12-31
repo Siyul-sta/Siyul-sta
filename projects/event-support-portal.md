@@ -9,6 +9,6 @@ A portable web application package for event information, participation support 
 - Implemented email verification and notification integration paths, access-controlled operator workflows, audit records, and configurable operational limits.
 - Included local integration and portable-environment tests; external hosting and real email delivery require separate deployment verification.
 
-This is a software-engineering case study, not evidence of financial transactions, production deployment, or successful email delivery. Original site branding, participant and administrator details, financial information, live configuration, and source code are not redistributed.
+This is a software-engineering case study, not evidence of financial transactions, production deployment, or successful email delivery. Original site branding, participant and administrator details, financial information, live configuration, and the original operational source code are not redistributed. [Event Support Portal demo](https://github.com/Siyul-sta/event-support-portal-demo) is an anonymized runnable adaptation with temporary credentials and a local, in-memory database; real email delivery and payments are not configured.
 
 **Skills:** JavaScript, Node.js, SQL, relational database design, full-stack development, deployment engineering, integration testing.
