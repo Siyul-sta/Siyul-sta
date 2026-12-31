@@ -13,7 +13,7 @@ I focus on statistical modeling, machine learning, and data-driven problem solvi
 | Project | Focus | Documented result |
 | --- | --- | --- |
 | [Cardiovascular & Metabolic Risk Prediction](https://github.com/Siyul-sta/CDS) | Clinical tabular data, classification, calibration, thresholds, and error analysis | **Top Excellence Award (team project); internal holdout ROC-AUC 0.9208** |
-| [Speech Enhancement Research](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026) | DSP, MaskCNN, MP-SENet, TF-Locoformer, model evaluation and reproducible inference | **Reported validation PESQ-WB 3.4010** for the documented TF-Locoformer submission |
+| [Speech Enhancement Research](https://github.com/Siyul-sta/Speech-Enhancement-DL-2026) | DSP, MaskCNN, MP-SENet, TF-Locoformer, model evaluation and reproducible inference | **Reported validation PESQ-WB 3.4648** for the final-report V6 hybrid candidate; 3.4010 for the public TF-Locoformer submission |
 
 Results are from the respective projects' documented internal evaluation or validation records, not independent external or hidden-test evaluation. See the repositories for metric provenance, limitations, and reproducibility instructions.
 
@@ -27,9 +27,13 @@ The speech-enhancement portfolio consolidates the four public implementation rep
 | [Manufacturing quality & defect analysis](projects/manufacturing-quality-analysis.md) | Comento job training; EDA, clustering, regression, SHAP and Power BI | Case study |
 | [Real-time vehicle detection](projects/vehicle-detection.md) | AI coursework; YOLOv4 labeling, fine-tuning and webcam inference | Case study |
 | [AI-assisted ordering and inventory optimization](projects/inventory-hackathon.md) | Gangwon AI+X Hackathon; team lead, Excellence Award | Case study |
+| [Real-time chat moderation console](projects/chat-guard.md) | Local AI-assisted moderation, bounded queues, reliability and synthetic load tests | Case study |
+| [Clustering algorithms and performance engineering](projects/clustering-algorithms.md) | Custom K-means/DBSCAN, statistical diagnostics and grid-indexed acceleration | Case study |
+| [Local meeting assistant](projects/meeting-assistant.md) | Transcript processing, local UI, AI workflow and demo tests | Case study |
+| [Event participation & support portal](projects/event-support-portal.md) | Full-stack workflow, SQL schema, portable backend and integration tests | Case study |
 | [YUL Labs / Student OS](https://github.com/Siyul-sta/yul-labs) | Student productivity workflow design and responsive landing page | Public landing-page source; product listed as coming soon |
 
-The case studies describe completed academic, training and hackathon work without redistributing restricted datasets, course assets, team code or unpublished research. They are not additional executable repositories.
+The case studies describe academic, training, hackathon, and software prototype work without redistributing restricted datasets, course assets, team code or unpublished research. They are not additional executable repositories.
 
 ## Technical toolkit
 
