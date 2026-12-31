@@ -23,6 +23,6 @@ A local, browser-based operator console for event chat moderation. The prototype
 A 61-minute test was started, but only its 210-second intermediate evidence is available; its completion, sustained memory behavior and final metrics are **unverified**. None of these trials establishes live Zoom performance, GPU/LLM quality, or streaming impact.
 
 ## Public scope
-This portfolio case study summarizes the v0.4 package and recorded synthetic tests. Live configuration, operational detection rules, proprietary SDK assets, participant data, event-specific details and underlying implementation are not redistributed.
+This portfolio case study summarizes the v0.4 package and recorded synthetic tests. Live configuration, operational detection rules, proprietary SDK assets, participant data, event-specific details and original live implementation are not redistributed. A runnable, anonymized local adaptation is available in [Chat Guard demo](https://github.com/Siyul-sta/chat-guard-demo). The public CLI does not support live meetings.
 
 **Skills:** Python, SQLite, asynchronous processing, LLM integration, software testing, reliability engineering, performance analysis.
